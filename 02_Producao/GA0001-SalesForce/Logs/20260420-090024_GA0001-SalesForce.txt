@@ -1,0 +1,7 @@
+2026-04-20 09:00:24,396 - INFO - --- Iniciando automação 'GA0001-SalesForce' - 20260420-090024 ---
+2026-04-20 09:00:24,472 - INFO - --- Executando automacao do Sales Force para Adriano
+2026-04-20 09:01:06,422 - ERROR - Falha ao acessar o Sales Force: name 'navegador' is not defined
+2026-04-20 09:01:06,423 - INFO - --- Execução finalizada ---
+2026-04-20 09:01:06,423 - INFO - Tempo total de execução: 42.17 segundos
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

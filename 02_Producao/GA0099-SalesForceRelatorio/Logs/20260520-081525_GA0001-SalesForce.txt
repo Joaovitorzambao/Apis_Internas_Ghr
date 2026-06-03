@@ -1,0 +1,106 @@
+2026-05-20 08:15:25,177 - INFO - --- Iniciando automação 'GA0001-SalesForce' - 20260520-081525 ---
+2026-05-20 08:15:25,178 - INFO - --- Executando automacao do Sales Force para Gloria
+2026-05-20 08:15:30,950 - INFO - usuario inserido com sucesso
+2026-05-20 08:15:31,309 - INFO - senha inserido com sucesso
+2026-05-20 08:15:31,458 - INFO - Clique em 'botao login' realizado com sucesso
+2026-05-20 08:15:37,338 - INFO - Elemento 'dropdown opportunities' encontrado com sucesso
+2026-05-20 08:15:38,900 - INFO - Clique em 'dropdown opportunities' realizado com sucesso
+2026-05-20 08:15:40,252 - INFO - Clique em 'opcao LATAM' realizado com sucesso
+2026-05-20 08:15:45,634 - INFO - --- Oportunidade extraida 0: Nome: CLIN DE O DR ROMEU TOLENTINO ASSOC LTDA - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 24/08/2017 17:19 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:45.634302 - Previsão de entrega: 31/12/2026 - Valor Esperado: BRL 171.613,21 ---
+2026-05-20 08:15:45,763 - INFO - --- Oportunidade extraida 1: Nome: CENTRO DE ONCOLOGIA CASCAVEL - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 13/08/2018 18:11 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:45.763880 - Previsão de entrega: 31/12/2026 - Valor Esperado: BRL 572.091,23 ---
+2026-05-20 08:15:45,888 - INFO - --- Oportunidade extraida 2: Nome: CENTRO MEDICO INTEGRADO DO SUDOESTE - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 21/05/2019 16:02 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:45.888912 - Previsão de entrega: 30/10/2026 - Valor Esperado: BRL 228.817,62 ---
+2026-05-20 08:15:46,014 - INFO - --- Oportunidade extraida 3: Nome: ASSOCIACAO PARANA EMPREENDIMENTOS HOSPITALARES - Nome Da Oportunidade: Tasy Prestador #THC#NC#Opex - Responsavel: Adriano Pinheiro - Data de Criação: 03/05/2022 15:39 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:46.014540 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 174.075,75 ---
+2026-05-20 08:15:46,156 - INFO - --- Oportunidade extraida 4: Nome: ANESTESIOLOGISTAS ASSOCIADOS LTDA - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 31/05/2022 08:13 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:46.156136 - Previsão de entrega: 30/12/2026 - Valor Esperado: BRL 189.374,61 ---
+2026-05-20 08:15:46,313 - INFO - --- Oportunidade extraida 5: Nome: Oftalcam Hospital dos Olhos - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 05/01/2024 16:34 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:46.313167 - Previsão de entrega: 30/06/2026
+Close Date pulling in - Valor Esperado: BRL 185.326,39 ---
+2026-05-20 08:15:46,455 - WARNING - Data não disponível para a oportunidade 'INST.DA VISAO DR.LUIZ ANTONIO KOSS' na linha 6
+2026-05-20 08:15:46,602 - INFO - --- Oportunidade extraida 7: Nome: FOZ DAY HOSPITAL LTDA - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 22/07/2024 09:41 - Última atividade: 2025-11-04 00:00:00 - Dias: 197 days, 8:15:46.602314 - Previsão de entrega: 30/12/2026 - Valor Esperado: BRL 128.080,13 ---
+2026-05-20 08:15:46,732 - INFO - --- Oportunidade extraida 8: Nome: UNIMED COSTA OESTE - Nome Da Oportunidade: Tasy Operadora #THI#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 19:55 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:46.732264 - Previsão de entrega: 31/12/2026 - Valor Esperado: BRL 250.000,00 ---
+2026-05-20 08:15:46,856 - WARNING - Data não disponível para a oportunidade 'INSTITUTO DO RIM DE UMUARAMA LTDA' na linha 9
+2026-05-20 08:15:46,974 - INFO - --- Oportunidade extraida 10: Nome: HOSPITAL E MATERNIDADE DR LIMA LTDA - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 20:04 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:46.974557 - Previsão de entrega: 30/12/2026 - Valor Esperado: BRL 100.000,00 ---
+2026-05-20 08:15:47,101 - WARNING - Data não disponível para a oportunidade 'ASSOCIAC?O HOSPITALAR BENEFICENTE MOACIR MICHELETTO' na linha 11
+2026-05-20 08:15:47,220 - INFO - --- Oportunidade extraida 12: Nome: UNIMED APUCARANA COOPERATIVA DE TRABALHO MEDICO - Nome Da Oportunidade: Tasy Operadora #THI#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 21:25 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:47.220818 - Previsão de entrega: 31/07/2026 - Valor Esperado: BRL 383.501,05 ---
+2026-05-20 08:15:47,365 - INFO - --- Oportunidade extraida 13: Nome: UNIMED DE CIANORTE COOPERATIVA DE TRABALHO MEDICO - Nome Da Oportunidade: Tasy Operadora #THI#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 21:32 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:47.365575 - Previsão de entrega: 31/07/2026 - Valor Esperado: BRL 261.084,83 ---
+2026-05-20 08:15:47,556 - INFO - --- Oportunidade extraida 14: Nome: UNIMED DE CIANORTE COOPERATIVA DE TRABALHO MEDICO - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 21:35 - Última atividade: 2025-10-24 00:00:00 - Dias: 208 days, 8:15:47.556224 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 75.026,36 ---
+2026-05-20 08:15:47,803 - INFO - --- Oportunidade extraida 15: Nome: NOROSPAR - ASSOCIACAO BENEFICENTE DE SAUDE DO NOROESTE DO PARANA - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 21:44 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:47.803717 - Previsão de entrega: 30/07/2026 - Valor Esperado: BRL 89.200,00 ---
+2026-05-20 08:15:47,985 - INFO - --- Oportunidade extraida 16: Nome: POLICLINICA SAO VICENTE DE PAULA LTDA - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 09/09/2024 21:57 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:47.985056 - Previsão de entrega: 31/07/2026 - Valor Esperado: BRL 105.215,00 ---
+2026-05-20 08:15:48,151 - WARNING - Data não disponível para a oportunidade 'ASSISTCARE LTDA' na linha 17
+2026-05-20 08:15:48,293 - INFO - --- Oportunidade extraida 18: Nome: FUNDACAO HOSPITALAR DE SAUDE - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex#SPData - Responsavel: Adriano Pinheiro - Data de Criação: 04/10/2024 16:45 - Última atividade: 2025-10-21 00:00:00 - Dias: 211 days, 8:15:48.293200 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 719.783,50 ---
+2026-05-20 08:15:48,443 - INFO - --- Oportunidade extraida 19: Nome: Clinica de Olhos Paranavai - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 08/10/2024 09:58 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:48.443795 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 143.956,70 ---
+2026-05-20 08:15:48,716 - WARNING - Data não disponível para a oportunidade 'UNIMED DE PARANAVAI COOPERATIVA DE TRABALHO MEDICO' na linha 20
+2026-05-20 08:15:48,885 - INFO - --- Oportunidade extraida 21: Nome: MD GASTRO - CLIN LISTER ATENDIMENTO MEDICO HOSPITALAR - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 14/10/2024 11:09 - Última atividade: 2025-11-04 00:00:00 - Dias: 197 days, 8:15:48.885435 - Previsão de entrega: 31/07/2026 - Valor Esperado: BRL 150.000,00 ---
+2026-05-20 08:15:49,043 - INFO - --- Oportunidade extraida 22: Nome: UNIMED FRANCISCO BELTRAO - Nome Da Oportunidade: Tasy Operadora #THI#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 13/11/2024 10:14 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:49.043825 - Previsão de entrega: 30/12/2026 - Valor Esperado: BRL 150.000,00 ---
+2026-05-20 08:15:49,254 - INFO - --- Oportunidade extraida 23: Nome: A. Muzachi & Muzachi Ltda - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 30/01/2025 13:50 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:49.254200 - Previsão de entrega: 30/06/2026
+Close Date pulling in - Valor Esperado: BRL 150.000,00 ---
+2026-05-20 08:15:49,451 - INFO - --- Oportunidade extraida 24: Nome: Lazari e Berbel Ltda. - Nome Da Oportunidade: Tasy Prestador #THC#NC - Responsavel: Adriano Pinheiro - Data de Criação: 06/08/2025 13:54 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:49.451226 - Previsão de entrega: 30/07/2026 - Valor Esperado: BRL 150.000,00 ---
+2026-05-20 08:15:49,586 - WARNING - Data não disponível para a oportunidade 'FUNDACAO MUNICIPAL DE SAUDE DE FOZ DO IGUACU' na linha 25
+2026-05-20 08:15:49,715 - WARNING - Data não disponível para a oportunidade 'HOSPITAL FREI LUIZ LTDA' na linha 26
+2026-05-20 08:15:49,844 - INFO - --- Oportunidade extraida 27: Nome: CONSAMU - Nome Da Oportunidade: Tasy Prestador - Public Sector (Cascavel) #THC#NC#PublicSector#Salux - Responsavel: Adriano Pinheiro - Data de Criação: 06/02/2026 10:17 - Última atividade: 2026-02-06 00:00:00 - Dias: 103 days, 8:15:49.844829 - Previsão de entrega: 31/07/2026 - Valor Esperado: BRL 200.000,00 ---
+2026-05-20 08:15:49,975 - WARNING - Data não disponível para a oportunidade 'UNIVERSIDADE ESTADUAL DO OESTE DO PARANA' na linha 28
+2026-05-20 08:15:50,102 - INFO - --- Oportunidade extraida 29: Nome: HOSPITAL DA VISAO DO PARANA LTDA ME - Nome Da Oportunidade: Tasy Prestador #THC#NC#Capex - Responsavel: Adriano Pinheiro - Data de Criação: 19/05/2015 09:24 - Última atividade: 2025-10-27 00:00:00 - Dias: 205 days, 8:15:50.102012 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 179.963,19 ---
+2026-05-20 08:15:50,239 - INFO - --- Oportunidade extraida 30: Nome: UNIMED NORTE PARANA COOP REG TRAB MEDICO - Nome Da Oportunidade: Tasy Prestador - Migração HTML5 #THC#IB#MigrationJava - Responsavel: Andrei Gomes - Data de Criação: 15/12/2022 15:00 - Última atividade: 2025-09-15 00:00:00 - Dias: 247 days, 8:15:50.239823 - Previsão de entrega: 30/06/2026 - Valor Esperado: BRL 290.707,65 ---
+2026-05-20 08:15:50,370 - WARNING - Data não disponível para a oportunidade 'FUNDO MUNICIPAL DE SAUDE' na linha 31
+2026-05-20 08:15:50,502 - INFO - --- Oportunidade extraida 32: Nome: FUNDO MUNICIPAL DE SAUDE DE IMBITUVA - Nome Da Oportunidade: Tasy Prestador - Public Sector #THC#NC#PublicSector - Responsavel: Andrei Gomes - Data de Criação: 16/03/2026 14:54 - Última atividade: 2026-03-11 00:00:00 - Dias: 70 days, 8:15:50.502618 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 150.000,00 ---
+2026-05-20 08:15:50,637 - INFO - --- Oportunidade extraida 33: Nome: INSTITUTO DE CANCER DE LONDRINA - Nome Da Oportunidade: Tasy Prestador - Migração HTML5, Auditoria Q3 e Suporte PRO #THC#IB#Additive#Capex#3.7#Pro#Delphi - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 22/01/2024 08:34 - Última atividade: 2026-05-06 00:00:00 - Dias: 14 days, 8:15:50.637092 - Previsão de entrega: 31/05/2026 - Valor Esperado: BRL 2.081.177,77
+Amount trending down ---
+2026-05-20 08:15:50,788 - INFO - --- Oportunidade extraida 34: Nome: MATERNIDADE E CIRURGIA N S DO ROCIO LIMITADA - Nome Da Oportunidade: Tasy Prestador - Portais #THC#IB#Portal - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 23/01/2024 11:32 - Última atividade: 2025-09-04 00:00:00 - Dias: 258 days, 8:15:50.788769 - Previsão de entrega: 31/07/2026 - Valor Esperado: BRL 50.000,00 ---
+2026-05-20 08:15:50,910 - INFO - --- Oportunidade extraida 35: Nome: ASSOCIACAO HOSPITALAR BOM JESUS - Nome Da Oportunidade: Tasy Prestador - Migração HTML5 #THC#IB#MigrationDelphi#Artefatos#Big - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 15/07/2024 19:26 - Última atividade: 2026-02-12 00:00:00 - Dias: 97 days, 8:15:50.910240 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 1.431.367,80 ---
+2026-05-20 08:15:51,043 - INFO - --- Oportunidade extraida 36: Nome: FEDERACAO ESPIRITA DO PARANA HOSPITAL ESPIRITA DE - Nome Da Oportunidade: Tasy Prestador - Migração HTML5 #THC#IB#MigrationDelphi - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 15/07/2024 19:36 - Última atividade: 2026-04-15 00:00:00 - Dias: 35 days, 8:15:51.043212 - Previsão de entrega: 30/06/2026 - Valor Esperado: BRL 110.573,30 ---
+2026-05-20 08:15:51,169 - INFO - --- Oportunidade extraida 37: Nome: INSTITUTO MARINGA DE IMAGEM LTDA - Nome Da Oportunidade: Tasy Prestador - Migração HTML5 #THC#IB#Migration#Delphi - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 08/10/2024 15:13 - Última atividade: 2026-02-19 00:00:00 - Dias: 90 days, 8:15:51.169264 - Previsão de entrega: 30/06/2026 - Valor Esperado: BRL 795.564,79 ---
+2026-05-20 08:15:51,288 - WARNING - Data não disponível para a oportunidade 'IOP Produtos e Servicos de Quimioterapia LTDA' na linha 38
+2026-05-20 08:15:51,411 - INFO - --- Oportunidade extraida 39: Nome: INSTITUTO MARINGA DE IMAGEM LTDA - Nome Da Oportunidade: Tasy Prestador - Reforma Tributária #THC#IB#RF - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 27/10/2025 13:46 - Última atividade: 2025-11-11 00:00:00 - Dias: 190 days, 8:15:51.411280 - Previsão de entrega: 30/07/2026
+Close Date pushing out - Valor Esperado: BRL 14.225,73 ---
+2026-05-20 08:15:51,556 - INFO - --- Oportunidade extraida 40: Nome: PREFEITURA MUNICIPAL DE ARAUCÁRIA - Nome Da Oportunidade: Tasy Prestador - Migração HTML5 #THC#IB#MigrationDelphi - Responsavel: Bruna Mayara Pontes Grieleitow - Data de Criação: 13/02/2026 17:19 - Última atividade: 2026-02-20 00:00:00 - Dias: 89 days, 8:15:51.556407 - Previsão de entrega: 30/06/2026 - Valor Esperado: BRL 297,00 ---
+2026-05-20 08:15:51,690 - WARNING - Data não disponível para a oportunidade 'ASSOCIACAO HOSPITALAR BOM JESUS' na linha 41
+2026-05-20 08:15:51,802 - WARNING - Data não disponível para a oportunidade 'MUNICIPIO DE ARAUCARIA' na linha 42
+2026-05-20 08:15:51,920 - WARNING - Data não disponível para a oportunidade 'INSTITUTO POLICLINICA PB' na linha 43
+2026-05-20 08:15:52,037 - INFO - --- Oportunidade extraida 44: Nome: MATERNIDADE E CIRURGIA N S DO ROCIO LIMITADA - Nome Da Oportunidade: Hospital do Rocio #PACS#NC#RentalPPP#Business Partner: GHR - Responsavel: Gloria D'Almeida - Data de Criação: 29/07/2024 16:38 - Última atividade: 2026-02-11 00:00:00 - Dias: 98 days, 8:15:52.037380 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 307.380,00 ---
+2026-05-20 08:15:52,156 - INFO - --- Oportunidade extraida 45: Nome: HOSPITAL E MATERNIDADE 13 DE MAIO VILA ROMANA SA - Nome Da Oportunidade: Hospital e Maternidade 13 de Maio #PACS#NC#RentalPPP#Business Partner: GHR - Responsavel: Gloria D'Almeida - Data de Criação: 04/10/2024 16:17 - Última atividade: 2026-02-11 00:00:00 - Dias: 98 days, 8:15:52.156380 - Previsão de entrega: 30/09/2026
+Close Date pushing out - Valor Esperado: BRL 134.400,00 ---
+2026-05-20 08:15:52,275 - INFO - --- Oportunidade extraida 46: Nome: UNIMED NORTE PARANA COOP REG TRAB MEDICO - Nome Da Oportunidade: Unimed Norte (Cornélio Procópio) #PACS#NC#RentalPPP#Business Partner: GHR - Responsavel: Gloria D'Almeida - Data de Criação: 08/11/2024 16:13 - Última atividade: 2026-02-11 00:00:00 - Dias: 98 days, 8:15:52.275088 - Previsão de entrega: 31/12/2026 - Valor Esperado: BRL 134.400,00 ---
+2026-05-20 08:15:52,392 - INFO - --- Oportunidade extraida 47: Nome: INSTITUTO DE SAUDE BOM JESUS - Nome Da Oportunidade: Instituto Bom Jesus de Ivaiporã #PACS#NC#RentalPPP#Business Partner: GHR - Responsavel: Gloria D'Almeida - Data de Criação: 08/11/2024 16:59 - Última atividade: 2026-02-11 00:00:00 - Dias: 98 days, 8:15:52.392272 - Previsão de entrega: 30/09/2026 - Valor Esperado: BRL 134.400,00 ---
+2026-05-20 08:15:52,523 - INFO - --- Oportunidade extraida 48: Nome: UNIMED COSTA OESTE COOPERATIVA DE TRABALHO MEDICO - Nome Da Oportunidade: Unimed Costa Oeste#PACS#NC#RentalPPP#Business Partner: GHR - Responsavel: Gloria D'Almeida - Data de Criação: 17/04/2025 09:47 - Última atividade: 2026-02-11 00:00:00 - Dias: 98 days, 8:15:52.523039 - Previsão de entrega: 30/09/2026
+Close Date pushing out - Valor Esperado: BRL 134.400,00 ---
+2026-05-20 08:15:52,672 - INFO - --- Oportunidade extraida 49: Nome: HOSPITAL DE CARIDADE SAO VICENTE DE PAULO - Nome Da Oportunidade: Hosp Caridade Sao Vicente de Paulo #PACS#NC#RentalPPP#Business Partner: GHR - Responsavel: Gloria D'Almeida - Data de Criação: 25/04/2025 14:20 - Última atividade: 2026-02-27 00:00:00 - Dias: 82 days, 8:15:52.672652 - Previsão de entrega: 30/06/2026
+Close Date pulling in - Valor Esperado: BRL 385.170,83 ---
+2026-05-20 08:15:52,673 - INFO - Tentativa 1 de clicar no elemento 'Link Leads'
+2026-05-20 08:15:53,619 - INFO - Elemento 'Link Leads' clicado com sucesso (ActionChains).
+2026-05-20 08:15:56,629 - INFO - Tentativa 1 de clicar no elemento 'Dropdown Leads'
+2026-05-20 08:15:57,324 - INFO - Elemento 'Dropdown Leads' clicado com sucesso (método direto).
+2026-05-20 08:15:59,326 - INFO - Tentativa 1 de clicar no elemento 'Opção My Partner Open Leads Latam'
+2026-05-20 08:16:00,045 - INFO - Elemento 'Opção My Partner Open Leads Latam' clicado com sucesso (método direto).
+2026-05-20 08:16:03,048 - INFO - Navegação até 'Partner Leads' concluída com sucesso.
+2026-05-20 08:16:13,563 - INFO - Tabela encontrada pelas classes
+2026-05-20 08:16:23,643 - ERROR - Erro ao extrair partner leads: Message: 
+Stacktrace:
+#0 0x56094d604fba <unknown>
+#1 0x56094d0896d0 <unknown>
+#2 0x56094d0db2aa <unknown>
+#3 0x56094d0db541 <unknown>
+#4 0x56094d1296c4 <unknown>
+#5 0x56094d100e5d <unknown>
+#6 0x56094d126b54 <unknown>
+#7 0x56094d100c03 <unknown>
+#8 0x56094d0cd7a8 <unknown>
+#9 0x56094d0ce421 <unknown>
+#10 0x56094d5c9b28 <unknown>
+#11 0x56094d5cd87f <unknown>
+#12 0x56094d5b1c49 <unknown>
+#13 0x56094d5ce405 <unknown>
+#14 0x56094d5974ff <unknown>
+#15 0x56094d5f2258 <unknown>
+#16 0x56094d5f2432 <unknown>
+#17 0x56094d603fa3 <unknown>
+#18 0x7f4924792609 start_thread
+
+2026-05-20 08:16:23,837 - INFO - Clique em 'dropdown perfil' realizado com sucesso
+2026-05-20 08:16:24,106 - INFO - Clique em 'botao logout' realizado com sucesso
+2026-05-20 08:16:24,106 - INFO - --- Encerrando o navegador Google Chrome ---
+2026-05-20 08:16:24,188 - INFO - --- Enviando E-mail ---
+2026-05-20 08:16:24,214 - INFO - --- Conectando com o Gmail ---
+2026-05-20 08:16:28,876 - INFO - E-mail enviado para: renanneves@ghr.com.br, gloriadalmeida@ghr.com.br, deciogusso@ghr.com.br
+2026-05-20 08:16:29,092 - INFO - E-mail combinado enviado com sucesso para gloriadalmeida@ghr.com.br
+2026-05-20 08:16:29,093 - INFO - --- Execução finalizada ---
+2026-05-20 08:16:29,094 - INFO - Tempo total de execução: 63.92 segundos
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------

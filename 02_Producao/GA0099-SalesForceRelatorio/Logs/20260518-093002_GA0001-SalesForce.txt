@@ -1,0 +1,7 @@
+2026-05-18 09:30:02,098 - INFO - --- Iniciando automação 'GA0001-SalesForce' - 20260518-093002 ---
+2026-05-18 09:30:02,099 - INFO - --- Executando automacao do Sales Force para Gloria
+2026-05-18 09:30:02,935 - ERROR - Falha ao acessar o Sales Force: name 'navegador' is not defined
+2026-05-18 09:30:02,935 - INFO - --- Execução finalizada ---
+2026-05-18 09:30:02,936 - INFO - Tempo total de execução: 0.84 segundos
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
